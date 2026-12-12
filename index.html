@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NGAYOMI · Ngawasi Ayoman Masyarakat Kalurahan</title>
+<meta name="description" content="Dashboard kepesertaan PU dan BPU PPBMP per kalurahan, BPJS Ketenagakerjaan dan Dinas PMK Kabupaten Bantul.">
+<meta name="theme-color" content="#0b3b2c">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- Preview saat link dibagikan (WhatsApp, Telegram, dll).
+-->
+<meta property="og:type" content="website">
+<meta property="og:title" content="NGAYOMI">
+<meta property="og:description" content="Ngawasi Ayoman Masyarakat Kalurahan · BPJS Ketenagakerjaan dan Dinas PMK Kabupaten Bantul">
+<meta property="og:image" content="https://raznanraedy-web.github.io/ngayomi/og-ngayomi.jpg">
+<meta property="og:url" content="https://raznanraedy-web.github.io/ngayomi/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+html,body{margin:0;height:100%;background:#0b3b2c}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff}
+#load{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(135deg,#0b3b2c,#146c43);color:#fff;font:600 16px system-ui,sans-serif;transition:opacity .4s}
+#load div{text-align:center}#load img{width:96px;height:96px;background:#fff;border-radius:24px;padding:12px}
+#load b{display:block;font-size:34px;letter-spacing:.06em;margin-top:14px}#load b span{color:#c6dc2b}
+#load a{color:#c6dc2b}
+</style>
+</head>
+<body>
+<div id="load"><div><img src="favicon.svg" alt=""><b>NGA<span>YOMI</span></b><p>Memuat dashboard…</p><p id="alt" hidden style="font-weight:400">Belum muncul? <a id="lnk" target="_top">Buka langsung di sini</a></p></div></div>
+<!-- GANTI 1: tempel link Web App Apps Script kamu (yang berakhiran /exec) di dalam tanda kutip di bawah -->
+<script>const EXEC_URL="https://script.google.com/macros/s/AKfycbzFja9kS8L2mSNZJ8V4-CDrOVWTmHPOGwJ-Lhk6svE06kjTSenNw0iFZhU73BM5UrzeyA/exec";</script>
+<iframe id="app" title="NGAYOMI" allow="clipboard-read; clipboard-write"></iframe>
+<script>
+const f=document.getElementById('app'),l=document.getElementById('load');
+f.src=EXEC_URL;document.getElementById('lnk').href=EXEC_URL;
+f.addEventListener('load',()=>{l.style.opacity=0;setTimeout(()=>l.remove(),400)});
+setTimeout(()=>{const a=document.getElementById('alt');if(a)a.hidden=false},8000);
+</script>
+</body>
+</html>
